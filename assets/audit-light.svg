@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="antigravity-token-audit architecture">
+<rect width="920" height="340" rx="12" fill="#FFFFFF"/>
+<rect x="16" y="16" width="888" height="308" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+<text x="36" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">antigravity-token-audit — read-only профайлер сессий и MCP-диеты</text>
+<text x="36" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#656D76">0 always-on правил · 0 хуков · Python 3 stdlib · разбор сотен сессий за ~2 сек</text>
+<rect x="36" y="88" width="272" height="196" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="52" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0969DA">1. Квота и кэш</text>
+<text x="52" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Вход / кэш / выход (веса 1x/0.1x/5x)</text>
+<text x="52" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Глубина контекста 0–50K .. 400K+</text>
+<text x="52" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Сбросы Plan Mode и пауз TTL</text>
+<text x="52" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Картинки &gt;=150K и автокомпакции</text>
+<text x="52" y="250" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656D76">transcript*.jsonl (read-only)</text>
+<rect x="324" y="88" width="272" height="196" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="340" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1A7F37">2. Инструменты и Turn-1</text>
+<text x="340" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Топ инструментов по lifetime-кэшу</text>
+<text x="340" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Повторные чтения и spill-файлы</text>
+<text x="340" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Полные перезаписи write_file &gt;80L</text>
+<text x="340" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Простаивающие MCP для codemode</text>
+<text x="340" y="250" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656D76">~/.gemini/ + mcp_config.json</text>
+<rect x="612" y="88" width="272" height="196" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="628" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#9A6700">3. Замер «До / После»</text>
+<text x="628" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Флаг --compare-date YYYY-MM-DD</text>
+<text x="628" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Дельта стоимости хода в процентах</text>
+<text x="628" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Готовые таблицы Markdown и JSON</text>
+<text x="628" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1F2328">• Топ самых дорогих сессий</text>
+<text x="628" y="250" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656D76">--days 14 --compare-date --json</text>
+<text x="36" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#656D76">On-demand диагностика расхода токенов для Google Antigravity · без вмешательства в цикл агента</text>
+</svg>

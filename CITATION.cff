@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use antigravity-token-audit in benchmarks or workflows, please cite it using this metadata."
+title: "antigravity-token-audit: Read-Only Session Profiler and MCP Diet Skill for Google Antigravity"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: https://github.com/Tamat21/antigravity-token-audit
+authors:
+  - alias: Tamat21
+keywords:
+  - antigravity
+  - google-antigravity
+  - telemetry
+  - token-audit
+  - token-optimization
