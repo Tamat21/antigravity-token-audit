@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.1] - 2026-12-05
+
+### Fixed
+- Replaced relative `skills/token-audit/scripts/audit_sessions.py` command in `skills/token-audit/SKILL.md` with explicit global/workspace plugin paths so running the skill from any working project avoids `FileNotFoundError` retry turns.
+
 ## [1.0.0] - 2026-12-04
 
 ### Added

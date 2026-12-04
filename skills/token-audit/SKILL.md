@@ -9,11 +9,17 @@ Run the bundled pure-stdlib read-only profiler instead of writing ad-hoc transcr
 
 ## Quick Commands
 
-Run against the last 14 days of local Antigravity transcripts and config:
+Run `scripts/audit_sessions.py` **relative to this `SKILL.md` directory** (not relative to the user's project CWD):
 
 ```bash
-python skills/token-audit/scripts/audit_sessions.py --days 14
+# macOS / Linux (global plugin install)
+python3 ~/.gemini/config/plugins/token-audit/skills/token-audit/scripts/audit_sessions.py --days 14
+
+# Windows PowerShell (global plugin install)
+python "$HOME\.gemini\config\plugins\token-audit\skills\token-audit\scripts\audit_sessions.py" --days 14
 ```
+
+(If installed inside a workspace at `.agents/plugins/token-audit/`, point to that path instead.)
 
 Common options:
 

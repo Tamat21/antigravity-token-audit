@@ -1,7 +1,7 @@
 {
   "name": "token-audit",
   "displayName": "Token Audit (On-Demand Session Profiler & MCP Diet)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-rule, zero-hook on-demand session profiler for Google Antigravity: audits transcript.jsonl token spend, cache resets, MCP Turn-1 bloat, heavy tools, and before/after plugin benchmarks in ~2 seconds using pure Python 3 stdlib.",
   "repository": "https://github.com/Tamat21/antigravity-token-audit",
   "homepage": "https://github.com/Tamat21/antigravity-token-audit#readme",
